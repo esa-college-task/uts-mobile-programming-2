@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import 'app_colors.dart';
-import 'app_typography.dart';
+import 'package:uts_mobile_programming_2/core/theme/app_colors.dart';
+import 'package:uts_mobile_programming_2/core/theme/app_typography.dart';
 
 abstract final class AppTheme {
   static ThemeData light() {
@@ -48,7 +48,7 @@ abstract final class AppTheme {
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: AppColors.inkPrimary, width: 1.5),
+          borderSide: const BorderSide(color: AppColors.inkPrimary, width: 2),
         ),
       ),
     );
